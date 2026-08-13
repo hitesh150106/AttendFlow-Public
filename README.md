@@ -13,11 +13,16 @@
   Manage attendance, assignments, results, announcements, analytics, payments, and much more from a single platform.
 </p>
 
+<p align="center">
+  <b>This Repository Consist Only README file , For Complete Source-Code reach me out.</b>
+  
+</p>
+
 ---
 
 ## 🚀 Live Demo
 
-🌐 **Frontend:** https://studentattendance-system.vercel.app
+🌐 **Live :** https://studentattendance-system.vercel.app
 
 ---
 
